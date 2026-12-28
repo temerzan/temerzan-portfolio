@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temirzhan | Backend Developer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d12;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
+.container{max-width:1000px;margin:auto;padding:35px 22px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;color:#8b9cff}
+nav a{color:#ccc;text-decoration:none;margin-left:18px}
+.hero{padding:100px 0 75px}
+.tag{color:#8b9cff}
+h1{font-size:55px;line-height:1.1;margin:15px 0}
+h2{font-size:30px}
+p{color:#aaa}
+.button{display:inline-block;background:#7185ff;color:white;padding:12px 22px;border-radius:9px;text-decoration:none;margin-top:15px}
+.card{background:#151923;border:1px solid #252b38;border-radius:14px;padding:24px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+footer{border-top:1px solid #252b38;margin-top:60px;padding-top:25px;color:#888}
+a{color:#9baaff}
+@media(max-width:600px){h1{font-size:40px}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="logo">Temirzhan.dev</div>
+<nav>
+<a href="#about">Обо мне</a>
+<a href="#projects">Проекты</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="tag">BACKEND DEVELOPER · KOSTANAY, KAZAKHSTAN</div>
+<h1>Привет, я<br>Темиржан.</h1>
+<p>Разрабатываю веб-сервисы и Telegram-ботов.<br>Создаю цифровые решения для людей и бизнеса.</p>
+<a class="button" href="#projects">Мои проекты →</a>
+</section>
+
+<section id="about">
+<h2>Обо мне</h2>
+<div class="card">
+<p>Я backend-разработчик и автор образовательных проектов. Работаю с Python, создаю API и Telegram-ботов для школ и малого бизнеса. Также помогаю подросткам изучать программирование.</p>
+</div>
+</section>
+
+<section id="projects">
+<h2>Мои проекты</h2>
+<div class="card">
+<h3>TaskManagerAPI</h3>
+<p>Backend API с авторизацией, управлением данными и документацией Swagger.</p>
+<a href="https://github.com/temerzan/TaskFlow-API" target="_blank">Открыть GitHub →</a>
+</div>
+</section>
+
+<section>
+<h2>Технологии</h2>
+<div class="grid">
+<div class="card">Python · FastAPI</div>
+<div class="card">SQLAlchemy · SQLite</div>
+<div class="card">Docker · Git</div>
+<div class="card">JWT · REST API</div>
+</div>
+</section>
+
+<section id="contacts">
+<h2>Контакты</h2>
+<div class="card">
+<p>GitHub: <a href="https://github.com/temerzan" target="_blank">@temerzan</a></p>
+<p>Костанай, Казахстан</p>
+<p>Открыт к предложениям</p>
+</div>
+</section>
+
+<footer>© 2026 Temirzhan. Создано с помощью HTML и CSS.</footer>
+</div>
+</body>
+</html>
